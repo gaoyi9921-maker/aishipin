@@ -1,0 +1,11 @@
+{
+  "items": [
+    { "id": "scene_01", "image": "images/scene_01.png", "text": "第一幕：AI正在分析你的电脑数据。", "seconds": 5 },
+    { "id": "scene_02", "image": "images/scene_02.png", "text": "第二幕：智能正在连接一切。", "seconds": 5 },
+    { "id": "scene_03", "image": "images/scene_03.png", "text": "第三幕：语音识别开始工作。", "seconds": 5 },
+    { "id": "scene_04", "image": "images/scene_04.png", "text": "第四幕：AI自动整理你的任务流程。", "seconds": 5 },
+    { "id": "scene_05", "image": "images/scene_05.png", "text": "第五幕：效率正在提升。", "seconds": 5 },
+    { "id": "scene_06", "image": "images/scene_06.png", "text": "第六幕：你开始享受智能生活。", "seconds": 5 },
+    { "id": "scene_07", "image": "images/scene_07.png", "text": "第七幕：未来已来。", "seconds": 5 }
+  ]
+}

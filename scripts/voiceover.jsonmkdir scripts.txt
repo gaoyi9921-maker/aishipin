@@ -1,0 +1,11 @@
+{
+  "items": [
+    { "id": "scene_01", "image": "images/scene_01.png", "text": "（这里写第1张图的旁白）", "seconds": 5 },
+    { "id": "scene_02", "image": "images/scene_02.png", "text": "（这里写第2张图的旁白）", "seconds": 5 },
+    { "id": "scene_03", "image": "images/scene_03.png", "text": "（这里写第3张图的旁白）", "seconds": 5 },
+    { "id": "scene_04", "image": "images/scene_04.png", "text": "（这里写第4张图的旁白）", "seconds": 5 },
+    { "id": "scene_05", "image": "images/scene_05.png", "text": "（这里写第5张图的旁白）", "seconds": 5 },
+    { "id": "scene_06", "image": "images/scene_06.png", "text": "（这里写第6张图的旁白）", "seconds": 5 },
+    { "id": "scene_07", "image": "images/scene_07.png", "text": "（这里写第7张图的旁白）", "seconds": 5 }
+  ]
+}
